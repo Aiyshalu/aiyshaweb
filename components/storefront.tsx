@@ -1,0 +1,4 @@
+'use client';
+import Link from 'next/link';import {useCart} from './cart-provider';import {Product} from '../lib/products';
+export function ProductCard({p}:{p:Product}){const {add}=useCart();return <article className="product-card"><Link href={`/products/${p.slug}`} className="product-image"><img src={p.image} alt={p.name}/>{p.tag&&<span>{p.tag}</span>}</Link><div className="product-info"><div><small>{p.category}</small><h3><Link href={`/products/${p.slug}`}>{p.name}</Link></h3><p>{p.unit}</p></div><div className="product-bottom"><strong>${p.price}</strong><button aria-label={`Add ${p.name} to cart`} onClick={()=>add(p)}>+</button></div></div></article>}
+export function SectionTitle({eyebrow,title,action}:{eyebrow:string,title:string,action?:string}){return <div className="section-title"><div><small>{eyebrow}</small><h2>{title}</h2></div>{action&&<Link className="text-link" href="/products">{action} →</Link>}</div>}

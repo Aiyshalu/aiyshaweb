@@ -1,0 +1,3 @@
+'use client';
+import Link from 'next/link';import {useCart} from './cart-provider';
+export default function Header(){const {count}=useCart();return <><div className="announcement">Southeast Asia delivery · Free shipping over $120 <span>✦</span> 30-day returns</div><header className="header"><Link href="/" className="logo">FRUIT<span>®</span></Link><nav><Link href="/products">All products</Link><Link href="/products?category=Lubricants">Lubricants</Link><Link href="/products?category=Filters">Filters</Link><Link href="/products?category=Tyres">Tyres</Link><Link href="/about">About</Link></nav><Link href="/cart" className="cart-link">Cart <b>{count}</b></Link></header></>}
