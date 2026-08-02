@@ -1,0 +1,1 @@
+.zh{display:none}.en{display:inline}html[data-lang=zh] .en{display:none}html[data-lang=zh] .zh{display:inline}.header-actions{display:flex;align-items:center;gap:18px}.language-toggle{font:10px 'DM Mono';color:var(--muted);display:flex;gap:7px}.language-toggle span.active{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
